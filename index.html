@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Loading Animation</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center; 
+      align-items: center; 
+      height: 100vh;
+      background: #000;
+    }
+
+    .spotify-loader {
+      display: flex;
+      gap: 6px;
+      align-items: flex-end;
+    }
+
+    .bar {
+      width: 6px;
+      height: 20px;
+      background: #1DB954;
+      border-radius: 3px;
+      animation: bounce 1s infinite ease-in-out;
+    }
+
+    .bar:nth-child(1) { animation-delay: 0s; }
+    .bar:nth-child(2) { animation-delay: 0.2s; }
+    .bar:nth-child(3) { animation-delay: 0.4s; }
+    .bar:nth-child(4) { animation-delay: 0.6s; }
+    .bar:nth-child(5) { animation-delay: 0.8s; }
+
+    @keyframes bounce {
+      0%, 100% { height: 20px; }
+      50% { height: 60px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="spotify-loader">
+    <div class="bar"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+  </div>
+</body>
+</html>
